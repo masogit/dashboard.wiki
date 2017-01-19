@@ -110,7 +110,7 @@
         - Animation
         - Sound Effect `why not put it in Toolbox`
         - Trigger
-        - Link `why not put it in Toolbox`
+        - Link `why not put it in Toolbox? answer: Toolbox just for add a component in page, Right click menu is for link the component`
         - Copy
         - Cut
         - Copy animation

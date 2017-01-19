@@ -150,7 +150,7 @@
         - composite by components
     - pages []
 
-## Features
+## Page
 
 - Base component
     - Border of components

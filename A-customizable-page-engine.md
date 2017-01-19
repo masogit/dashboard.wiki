@@ -154,7 +154,7 @@
 
 - Base component
     - Border of components
-    - Link
+    - Link - URL or any page in pages
     - Setting Interface (render a Setting window)
         - Style
         - Animation

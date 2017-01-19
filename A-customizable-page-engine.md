@@ -1,0 +1,166 @@
+## UI features (first around analyze)
+- Template center
+    - search name `but what's the names??`
+    - order by
+        - usage 用途
+        - type 功能
+        - theme 风格
+    - thumbnail
+- Mine
+    - My templates
+    - Enterprise templates
+    - Recenlty used
+- Toolbox - provide components
+    - Text
+    - Background
+    - Music
+    - Video
+    - Picture
+    - Shape `seems is part of Picture`
+    - Interact
+        - Link
+        - Dial
+        - Map
+        - Sound effect
+        - Count - Favorite, Like it, Flower and Vote
+        - Statistic for read
+        - WeChat - Avatar, Picture and Audio
+        - Timer - count down, record
+    - Form
+        - Selection - Input box, Radio, Checkbox, Select, Rating
+        - Charts - Pie, Bar, Line and Area
+        - Primary Submit button
+    - Animation
+    - Others
+        - Image Gallery
+        - Contact
+        - Message board
+        - Vote
+    - Adanced
+        - Customized Logo
+        - Remove advertisement
+- Actions
+    - Setting
+    - Save
+    - Publish
+    - Exit
+- Collection - a set of pages compound template
+    - Actions
+        - New (on footer)
+        - Save as My templates
+        - Delete
+        - Copy
+    - List - pages
+    - Category (on footer)
+        - Standard page (one screen)
+        - Long page (multiple screens)
+- Workspace
+    - Current active/edit template (preview)
+        - Insert components from Toolbox
+        - Drag and Drop (Place element freely)
+        - Auto display alignment (display vertical and horizaton lines)
+        - Resize dragging 8 points
+        - Rotate with different angles
+        - Text edit menu
+            - Font Family, Size, Color
+            - Background Color
+            - Bold, Italic, Underline, Strickline
+            - Align left, center, right
+            - Margin
+            - Link
+            - Clear style
+    - Component setting menu (float layer) **different components have different setting**
+        - Tabs (below are for **Text** component)
+            - Style
+                - Basic
+                    - Background color
+                    - Opacity
+                    - Fix position (only effect in Long page)
+                - Border
+                    - Width
+                    - Radius
+                    - Style - solid dot ...
+                    - Color
+                    - Rotation
+                - Shadow blur-radius spread-radius color
+                    - Blur radius
+                    - Spread radius
+                    - Color
+                    - Offset (light angles 0-360)
+            - Animation
+                - Menu
+                    - Add
+                    - Preview
+                - List (Fold/Unfold) - Auto name and Remove
+                    - Type
+                    - Time
+                    - Delay
+                    - Count or loop
+            - Tigger
+                - Actions: click or shake
+                - Component - drop down list show all components in page
+                    - Delay then hide
+                    - Show pictures (randomly)
+        - Menu (Foot)
+            - Save
+            - Clear
+    - Right click menu (shortcut)
+        - Edit
+        - Style
+        - Animation
+        - Sound Effect `why not put it in Toolbox`
+        - Trigger
+        - Link `why not put it in Toolbox`
+        - Copy
+        - Cut
+        - Copy animation
+        - Layer Menu
+            - Top 置顶
+            - Level up
+            - Level down
+            - Bottom
+            - Remove `why not put it in above menu`
+    - Edit Menu (fixed on right side)
+        - Undo
+        - Redo
+        - Refresh
+        - Copy
+        - Background
+        - Music
+        - Animation
+        - Grid
+        - Frame border (default mobile phone)
+        - Warning - when components out of frame, display yellow or red
+- Assistant menus
+    - Audit and rules
+    - Tutorials
+    - Customer service
+    - Feedback
+
+
+## State management
+
+> Template(s) > page(s) > components > props ... styles ... animation ... trigger > children
+
+- templates []
+- mine []
+- current_template
+    - current_page
+        - virtual_dom
+        - composite by components
+    - pages []
+
+## Features
+
+- Base component
+    - Border of components
+    - Link
+    - Setting Interface (render a Setting window)
+        - Style
+        - Animation
+        - Trigger
+        - Sound effect
+- Container
+    - Actions: Copy, Cut, Paster and Remove components
+    - Movement, rotate and resize components
+    - Index Layer
